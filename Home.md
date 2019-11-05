@@ -5,6 +5,6 @@ Welcome to the Blog wiki!
 1. 首先在github 上创建一个远程的仓库 
 2. 在本地创建一个同名的文件进入该文件（git命令与Linux命令相同）克隆该远程项目
 3. 将本地项目辅助到克隆到本地的文件夹中 首先查看是否存在该项目 使用命令`git status`可以看到一个红色的就是项目的文件夹名称。
-4.1 `git add Blog`把要提交的所有修改放到暂存区（Stage），
-4.2 `git commit -m "Blog1.0"` 这个命令的作用是将暂存区文件提交到本地仓库。
-4.3 `git push`
+4. `git add Blog`把要提交的所有修改放到暂存区（Stage）
+5. `git commit -m "Blog1.0"` 这个命令的作用是将暂存区文件提交到本地仓库。
+6. `git push -u origin master`将本地库提交到远程仓库中
